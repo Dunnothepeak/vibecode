@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lategame — MLBB Pro Manual</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">MLBB Pro Manual</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="draft.html">Draft</a></li>
+    <li><a href="turtle.html">Turtle</a></li>
+    <li><a href="rotations.html">Rotations</a></li>
+    <li><a href="lategame.html" class="active">Lategame</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="draft.html">01 — Draft Picking</a>
+  <a href="turtle.html">02 — First Turtle</a>
+  <a href="rotations.html">03 — Rotations</a>
+  <a href="lategame.html" class="active">04 — Lategame</a>
+</div>
+
+<div class="page-wrap">
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <p class="sidebar-label">Chapter 04</p>
+      <ul class="sidebar-links">
+        <li><a href="#overview" class="active">Overview</a></li>
+        <li><a href="#latemid">Late-Mid Positioning</a></li>
+        <li><a href="#latemid-winning" class="sub">→ Winning</a></li>
+        <li><a href="#latemid-losing" class="sub">→ Losing</a></li>
+        <li><a href="#lategame">True Lategame</a></li>
+        <li><a href="#lord">Lord Control</a></li>
+        <li><a href="#ending">Ending Positioning</a></li>
+        <li><a href="#comeback">Comeback Mechanics</a></li>
+        <li><a href="#matrix">Comp × Status Matrix</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-section">
+      <p class="sidebar-label">Other Chapters</p>
+      <ul class="sidebar-links">
+        <li><a href="draft.html">01 — Draft Picking</a></li>
+        <li><a href="turtle.html">02 — First Turtle</a></li>
+        <li><a href="rotations.html">03 — Rotations</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="content" id="overview">
+    <p class="breadcrumb">Macro Mechanics <span>/ Chapter 04</span></p>
+    <h1 class="page-title"><span>Lategame</span> Positioning</h1>
+    <p class="page-intro">The lategame is where everything converges — your comp, your match status, and your hero type all determine a completely different set of decisions. One teamfight lost at Lord can end the game. This chapter is a decision framework, not a script.</p>
+
+    <div class="callout info">
+      <p class="callout-label">📌 Three Variables That Define Your Lategame</p>
+      <p><strong>1. Team Comp Type</strong> (Pick-off / Split-push / UBE) &nbsp;·&nbsp; <strong>2. Match Status</strong> (Winning / Even / Losing) &nbsp;·&nbsp; <strong>3. Hero Type</strong> (your specific role and power spike timing). These three things together determine what you should be doing at every moment.</p>
+    </div>
+
+    <h2 id="latemid">Late-Mid Positioning</h2>
+    <p>Late-mid is approximately 10:00–13:00 — Lord has spawned or is spawning, inhibitor turrets are contested, and heroes are approaching final item builds. Every movement matters.</p>
+
+    <h3 id="latemid-winning">When Winning — Ending Positioning</h3>
+    <div class="callout win">
+      <p class="callout-label">🏆 Winning Mindset</p>
+      <p>Don't give the enemy a chance to use comeback mechanics. Play fast and grouped. In MPL PH, long games favor the losing team because item efficiency equalizes. If you're ahead — close it.</p>
+    </div>
+    <div class="dos-donts">
+      <div class="dos">
+        <p class="dos-label">Do This (Winning)</p>
+        <ul>
+          <li>Group after every kill and swing to Lord or base</li>
+          <li>Use Lord as a siege tool — it absorbs turret aggro</li>
+          <li>Keep your carry at maximum range during siege</li>
+          <li>Keep roam next to your carry, not chasing kills</li>
+          <li>Kill Lord before last turret — not after</li>
+        </ul>
+      </div>
+      <div class="donts">
+        <p class="donts-label">Don't Do This (Winning)</p>
+        <ul>
+          <li>Recall individually while enemy is alive</li>
+          <li>Chase kills past the throne area</li>
+          <li>Engage inside enemy base without Lord or numbers</li>
+          <li>Fight in their jungle at night vision disadvantage</li>
+          <li>Let your assassin go 1v5 into the base</li>
+        </ul>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Comp Type</th><th>Late-Mid Winning Approach</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Pick-off</strong></td><td>One more pick → Lord → End. Don't get greedy with multiple fights.</td></tr>
+          <tr><td><strong>Split-Push</strong></td><td>Split-pusher takes inhibitor turret. 4-man secures Lord simultaneously.</td></tr>
+          <tr><td><strong>UBE</strong></td><td>Group all 5 at the most threatened lane. Force fight in the open. Win → Lord → End.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 id="latemid-losing">When Losing — Counter-Attack Tactics</h3>
+    <p>Being behind in late-mid means the enemy is likely setting up Lord. <strong>The game is not over until the throne falls.</strong> Losing-side lategame is about creating a single high-value moment.</p>
+    <div class="diagram">
+      <p class="diagram-title">Counter-Attack Decision Tree — Late-Mid</p>
+      <pre>
+Enemy approaches Lord?
+├── Can you contest?
+│   ├── YES → Fight NOW before they smite.
+│   │   Win → steal Lord → instant counter-push.
+│   └── NO → Concede Lord. Group. Find a pick before push.
+└── Enemy split-pushing?
+    ├── Split-pusher isolated? → Collapse + kill.
+    └── Not isolated? → Ignore split. Kill their 4-man instead.</pre>
+    </div>
+    <div class="callout danger">
+      <p class="callout-label">⚠️ Lord Steal Realities</p>
+      <p>A Lord steal resets momentum entirely. But failed steal attempts give the enemy the buff AND your death. Only attempt if your Jungle has Smite available and you've cleared vision around the Lord pit.</p>
+    </div>
+
+    <h2 id="lategame">True Lategame (13:00+)</h2>
+    <p>Everyone has near-full builds. The gold gap narrows. Hero kit advantages and positioning matter far more than item leads. <strong>Scaling carries become unstoppable; poor positioning gets carry players one-shot.</strong></p>
+
+    <h2 id="lord">Lord Control</h2>
+    <p>Lord is not just a damage dealer — it is a siege unit that commands enemy defensive attention and can destroy turrets independently.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Scenario</th><th>How to Use Lord</th></tr></thead>
+        <tbody>
+          <tr><td><strong>After winning team fight</strong></td><td>Send Lord to the most damaged lane. Follow with your entire team — Lord drawing turret fire while you siege is optimal.</td></tr>
+          <tr><td><strong>No team fight win</strong></td><td>Do NOT attempt Lord if the enemy is alive and nearby. You'll likely lose the smite contest or get caught mid-channel.</td></tr>
+          <tr><td><strong>Steal when behind</strong></td><td>High risk, high reward. Only viable when Jungle has Smite and enemy Lord is below 30% HP. Requires vision of all 5 enemies.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="ending">Ending Positioning by Role</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Role</th><th>Heroes</th><th>Ending Position</th><th>Why</th></tr></thead>
+        <tbody id="endingTable"></tbody>
+      </table>
+    </div>
+
+    <h2 id="comeback">Comeback Mechanics</h2>
+    <p>MLBB has built-in comeback mechanics that benefit losing teams. Understanding them helps you exploit them when losing — and avoid them when winning.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Mechanic</th><th>How It Helps Losing Team</th><th>Implication for Winning Team</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Bounty Gold</strong></td><td>Killing a fed enemy gives extra gold</td><td>Don't let your fed carry get caught alone — the bounty wipes your lead</td></tr>
+          <tr><td><strong>Respawn Time</strong></td><td>Behind teams respawn faster proportionally in long games</td><td>End before 15 min if possible — long games favor the losing team</td></tr>
+          <tr><td><strong>Scaling Carries</strong></td><td>Heroes like Wanwan, Claude fully spike at 3–4 items regardless of early game</td><td>Never let a scaling gold laner farm freely while you're distracted elsewhere</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="matrix">Comp × Match Status Matrix</h2>
+    <p>Your lategame approach in one glance — cross your comp type with your match status to find your primary objective.</p>
+    <div class="matrix">
+      <div class="matrix-cell header"><p class="matrix-label">Comp \ Status</p></div>
+      <div class="matrix-cell header"><h4>Winning</h4></div>
+      <div class="matrix-cell header"><h4>Losing</h4></div>
+      <div class="matrix-cell"><h4 style="color:var(--accent)">Pick-off</h4></div>
+      <div class="matrix-cell"><p>One pick → Lord → End. Don't overthink it.</p></div>
+      <div class="matrix-cell"><p>Set bush traps near Lord pit. Wait for their mistake. One catch resets everything.</p></div>
+      <div class="matrix-cell"><h4 style="color:var(--accent)">Split-Push</h4></div>
+      <div class="matrix-cell"><p>Split-pusher takes inhibitor turret. 4-man takes Lord simultaneously.</p></div>
+      <div class="matrix-cell"><p>Continue split. Let them waste resources defending two threats. Die defending, not in a 5v5.</p></div>
+      <div class="matrix-cell"><h4 style="color:var(--accent)">UBE</h4></div>
+      <div class="matrix-cell"><p>Group all 5 at strongest lane. Force fight in the open. Win → Lord → End.</p></div>
+      <div class="matrix-cell"><p>Wait until sustain heroes hit full build. Force the fight inside your base if needed — sustain wins long fights.</p></div>
+    </div>
+
+    <div class="callout info">
+      <p class="callout-label">📌 Final MPL PH Note</p>
+      <p>Teams like ECHO and Falcons don't improvise in the lategame — they execute a pre-planned win condition. That win condition was set in the draft. Your lategame should feel like the conclusion of a plan that started at pick-ban.</p>
+    </div>
+
+    <div class="end-card">
+      <h3>You've finished the manual.</h3>
+      <p>Go back to the game and apply one chapter at a time. Macro is built habit by habit — not learned in a single read.</p>
+      <a href="index.html">← Back to Home</a>
+    </div>
+
+    <div class="page-nav">
+      <a href="rotations.html">← Chapter 03: Rotations</a>
+      <a href="index.html">Home →</a>
+    </div>
+  </main>
+</div>
+
+<script src="icons.js"></script>
+<script>
+function ic(name){
+  if(!HERO_ICONS[name])return name;
+  const fb=`https://placehold.co/24x24/16161f/e8c842?text=${encodeURIComponent(name[0])}`;
+  return`<span class="hero-cell"><img src="${HERO_ICONS[name]}" alt="${name}" onerror="this.src='${fb}'"> ${name}</span>`;
+}
+function ics(names){return names.map(n=>ic(n)).join(', ');}
+
+const endingRoles=[
+  ['EXP Lane',['Esmeralda','Fredrinn'],'Frontline — absorb tower shots, destroy towers first','Tanks the initial defensive damage so carries can deal freely'],
+  ['Midlane',['Pharsa','Yve'],'Mid-range — poke out defenders, protect flanks','Prevents counter-engage; can disengage quickly'],
+  ['Jungle',['Fanny','Hayabusa'],'Flank watch or follow-up kill','Assassin jungle watches for desperate enemy flank'],
+  ['Roam',['Atlas','Angela'],'Next to the carry at all times','One CC on your gold laner during siege ends the game in reverse'],
+  ['Gold Lane',['Claude','Wanwan','Beatrix'],'Maximum range — deal damage without getting caught','You are the primary DPS source; if you die, the siege stops'],
+];
+const et=document.getElementById('endingTable');
+endingRoles.forEach(([role,heroes,pos,why])=>{
+  et.innerHTML+=`<tr><td><strong>${role}</strong></td><td>${ics(heroes)}</td><td>${pos}</td><td>${why}</td></tr>`;
+});
+</script>
+</body>
+</html>

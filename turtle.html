@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First Turtle — MLBB Pro Manual</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">MLBB Pro Manual</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="draft.html">Draft</a></li>
+    <li><a href="turtle.html" class="active">Turtle</a></li>
+    <li><a href="rotations.html">Rotations</a></li>
+    <li><a href="lategame.html">Lategame</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="draft.html">01 — Draft Picking</a>
+  <a href="turtle.html" class="active">02 — First Turtle</a>
+  <a href="rotations.html">03 — Rotations</a>
+  <a href="lategame.html">04 — Lategame</a>
+</div>
+
+<div class="page-wrap">
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <p class="sidebar-label">Chapter 02</p>
+      <ul class="sidebar-links">
+        <li><a href="#intro" class="active">Overview</a></li>
+        <li><a href="#spawn">Why It Matters</a></li>
+        <li><a href="#exp-role">EXP Lane Goals</a></li>
+        <li><a href="#mid-role">Midlane Goals</a></li>
+        <li><a href="#jungle-role">Jungle Goals</a></li>
+        <li><a href="#roam-role">Roam Goals</a></li>
+        <li><a href="#gold-role">Gold Lane Goals</a></li>
+        <li><a href="#comp-diff">By Comp Type</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-section">
+      <p class="sidebar-label">Other Chapters</p>
+      <ul class="sidebar-links">
+        <li><a href="draft.html">01 — Draft Picking</a></li>
+        <li><a href="rotations.html">03 — Rotations</a></li>
+        <li><a href="lategame.html">04 — Lategame</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="content" id="intro">
+    <p class="breadcrumb">Macro Mechanics <span>/ Chapter 02</span></p>
+    <h1 class="page-title"><span>First</span> Turtle</h1>
+    <p class="page-intro">The first turtle at 2:00 is the most contested early objective in the game. How your team approaches it — and whether you're ready when it spawns — is one of the clearest indicators of macro understanding. Each role has a distinct job, and it shifts based on your comp type and hero type.</p>
+
+    <h2 id="spawn">Why the First Turtle Matters</h2>
+    <p>The first turtle grants <strong>gold and EXP to the entire team</strong>, accelerating first item spikes across all five players. Teams that consistently secure it create compounding advantages: faster rotations, earlier power spikes, and psychological momentum.</p>
+    <div class="callout">
+      <p class="callout-label">💡 Timing Anchor</p>
+      <p>Turtle spawns at 2:00. Your team should begin converging by 1:40 — unless your comp demands otherwise (e.g., split-push comps may skip it to apply lane pressure instead).</p>
+    </div>
+    <div class="diagram">
+      <p class="diagram-title">Map Positions at First Turtle (Standard)</p>
+      <pre>
+  TOP (EXP)                         BOT (GOLD)
+  ─────────                         ──────────
+  Finish wave →                     Shove wave →
+  rotate down mid                   rotate up river
+
+               ┌──────────────────┐
+               │   TURTLE AREA    │
+               │  JUNGLE + ROAM   │ ← Secure smite
+               │  zone approach   │   + vision
+               └──────────────────┘
+                         ↑
+                      MID LANE
+               Clear wave → assist</pre>
+    </div>
+
+    <!-- ROLE BLOCKS -->
+    <h2 id="exp-role">EXP Lane — First Turtle Goals</h2>
+    <div class="role-block">
+      <p class="role-tag">EXP Lane</p>
+      <h3>Push wave & create presence</h3>
+      <p>Push your wave under the enemy turret so it bounces back without you. This gives free time to rotate without losing CS.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Hero Type</th><th>Turtle Priority</th><th>What To Do</th></tr></thead>
+        <tbody id="expTurtleTable"></tbody>
+      </table>
+    </div>
+
+    <h2 id="mid-role">Midlane — First Turtle Goals</h2>
+    <div class="role-block mid">
+      <p class="role-tag">Midlane</p>
+      <h3>Wave clear → assist, don't lead</h3>
+      <p>Your wave must be cleared first. Arrive at turtle with skills ready — not on cooldown from pointless poke.</p>
+    </div>
+    <div class="dos-donts">
+      <div class="dos">
+        <p class="dos-label">Mid Do's</p>
+        <ul>
+          <li>Shove wave under turret before rotating</li>
+          <li>Arrive with burst/ult available</li>
+          <li>Threaten enemy frontline approaching turtle</li>
+          <li>Track enemy mid before rotating</li>
+        </ul>
+      </div>
+      <div class="donts">
+        <p class="donts-label">Mid Don'ts</p>
+        <ul>
+          <li>Leave mid before wave is cleared</li>
+          <li>Use ult on turtle rather than saving for a kill</li>
+          <li>Over-extend past turtle if team isn't there</li>
+          <li>Ignore enemy mid position</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 id="jungle-role">Jungle — First Turtle Goals</h2>
+    <div class="role-block jungle">
+      <p class="role-tag">Jungle</p>
+      <h3>Path to Turtle & Secure Smite</h3>
+      <p>The jungle owns the turtle smite. <strong>You must be at turtle with Smite available.</strong> If you waste Smite on a jungle camp, you've potentially cost the team the objective.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Jungle Type</th><th>Heroes</th><th>Turtle Path</th></tr></thead>
+        <tbody id="jungTurtleTable"></tbody>
+      </table>
+    </div>
+
+    <h2 id="roam-role">Roam — First Turtle Goals</h2>
+    <div class="role-block roam">
+      <p class="role-tag">Roam</p>
+      <h3>Vision & Enemy Denial</h3>
+      <p>Roam should be at the turtle area <strong>before anyone else</strong>. Set up vision in river bushes, contest approach, and either initiate or deny a fight depending on your hero type.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Roam Type</th><th>Heroes</th><th>Turtle Behavior</th></tr></thead>
+        <tbody id="roamTurtleTable"></tbody>
+      </table>
+    </div>
+
+    <h2 id="gold-role">Gold Lane — First Turtle Goals</h2>
+    <div class="role-block gold">
+      <p class="role-tag">Gold Lane</p>
+      <h3>Shove wave → Rotate up</h3>
+      <p>Gold lane is farthest from turtle but still expected to contribute. Shove wave quickly, then rotate up the river. Stay behind your frontline and poke or clean up kills.</p>
+    </div>
+    <div class="callout danger">
+      <p class="callout-label">⚠️ Common Mistake</p>
+      <p>Gold lane players who chase kills before shoving their wave arrive late — or not at all. A missed first turtle because your gold laner was farming is one of the most common macro errors at early-ranked play.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Gold Type</th><th>Heroes</th><th>Turtle Role</th></tr></thead>
+        <tbody id="goldTurtleTable"></tbody>
+      </table>
+    </div>
+
+    <h2 id="comp-diff">How Comp Type Changes First Turtle</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Comp Type</th><th>Turtle Approach</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Pick-off</strong></td><td>Look for a pick first. If successful, secure turtle in numbers advantage.</td><td>A 5v4 turtle is nearly uncontestable. The pick IS the setup.</td></tr>
+          <tr><td><strong>Split-Push</strong></td><td>May intentionally skip or send 4 — split-pusher continues lane.</td><td>Turret pressure is worth more than turtle gold in this comp's win plan.</td></tr>
+          <tr><td><strong>UBE</strong></td><td>Contest aggressively — force the 5v5 fight at turtle pit.</td><td>UBE wins extended fights. Turtle pit is your chosen battlefield.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <p class="callout-label">📌 MPL PH Reference</p>
+      <p>Blacklist International are known for structured UBE play that uses the turtle pit as a deliberate team fight zone. Understanding why they approach objectives this way is the foundation of reading competitive MLBB.</p>
+    </div>
+
+    <div class="page-nav">
+      <a href="draft.html">← Chapter 01: Draft Picking</a>
+      <a href="rotations.html">Chapter 03: Rotations →</a>
+    </div>
+  </main>
+</div>
+
+<script src="icons.js"></script>
+<script>
+function ic(name){
+  if(!HERO_ICONS[name])return name;
+  const fb=`https://placehold.co/24x24/16161f/e8c842?text=${encodeURIComponent(name[0])}`;
+  return`<span class="hero-cell"><img src="${HERO_ICONS[name]}" alt="${name}" onerror="this.src='${fb}'"> ${name}</span>`;
+}
+function ics(names){return names.map(n=>ic(n)).join(', ');}
+
+const expTurtle=[
+  ['Zone','High',ics(['Esmeralda','Terizla']),'Rotate in — your threat radius deters enemies from contesting'],
+  ['Invade','Medium',ics(['Yu Zhong','Yin']),'Check if you can deny enemy jungle buffs on the way down'],
+  ['Burst','Medium',ics(['Badang','Paquito']),'Rotate only if wave is shoved — your job is kill threat, not smite'],
+  ['Off-Meta','Depends','Varies','Follow IGL call; off-meta picks may be needed in lane instead'],
+];
+const et=document.getElementById('expTurtleTable');
+expTurtle.forEach(([type,pri,heroes,notes])=>{
+  et.innerHTML+=`<tr><td><strong>${type}</strong></td><td>${pri}</td><td>${notes}</td></tr>`;
+});
+// Redo with heroes col
+et.innerHTML='';
+expTurtle.forEach(([type,pri,heroes,notes])=>{
+  et.innerHTML+=`<tr><td><strong>${type}</strong></td><td>${pri}</td><td>${notes}</td></tr>`;
+});
+
+const jungTurtle=[
+  ['Assassin',['Fanny','Lancelot','Hayabusa'],'Fast clear toward turtle; may look for a kill first'],
+  ['Sustain',['Barats','Fredrinn'],'Full clear, arrive healthy — tank turtle damage if needed'],
+  ['Semi',['Alucard','Masha'],'Prioritize clearing your side, then rotate'],
+  ['Marksman',['Karrie','Granger'],'Full clear, safe path — do NOT invade'],
+];
+const jt=document.getElementById('jungTurtleTable');
+jungTurtle.forEach(([type,heroes,path])=>{
+  jt.innerHTML+=`<tr><td><strong>${type}</strong></td><td>${ics(heroes)}</td><td>${path}</td></tr>`;
+});
+
+const roamTurtle=[
+  ['Control',['Grock','Hylos'],'Create wall or zone between enemy and turtle pit'],
+  ['Crowd Control',['Atlas','Tigreal','Khufra'],'Wait for enemy to engage — then hard initiate'],
+  ['Heal',['Estes','Floryn'],'Stay near jungle to sustain them during turtle'],
+  ['Utility',['Angela','Mathilda'],'Shield/buff jungle before objective begins'],
+];
+const rt=document.getElementById('roamTurtleTable');
+roamTurtle.forEach(([type,heroes,behavior])=>{
+  rt.innerHTML+=`<tr><td><strong>${type}</strong></td><td>${ics(heroes)}</td><td>${behavior}</td></tr>`;
+});
+
+const goldTurtle=[
+  ['Power',['Brody','Melissa'],'Rotate fast, apply early DPS. Your spike is now — fight if you can.'],
+  ['Scaling',['Claude','Wanwan','Beatrix'],'Arrive safely. Stay out of danger. Your value grows later — don\'t feed.'],
+  ['Off-Role',['Chou'],'Flexible — follow IGL read. May need to lead fight or peel.'],
+];
+const gt=document.getElementById('goldTurtleTable');
+goldTurtle.forEach(([type,heroes,role])=>{
+  gt.innerHTML+=`<tr><td><strong>${type}</strong></td><td>${ics(heroes)}</td><td>${role}</td></tr>`;
+});
+</script>
+</body>
+</html>

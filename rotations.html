@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rotations — MLBB Pro Manual</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">MLBB Pro Manual</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="draft.html">Draft</a></li>
+    <li><a href="turtle.html">Turtle</a></li>
+    <li><a href="rotations.html" class="active">Rotations</a></li>
+    <li><a href="lategame.html">Lategame</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="draft.html">01 — Draft Picking</a>
+  <a href="turtle.html">02 — First Turtle</a>
+  <a href="rotations.html" class="active">03 — Rotations</a>
+  <a href="lategame.html">04 — Lategame</a>
+</div>
+
+<div class="page-wrap">
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <p class="sidebar-label">Chapter 03</p>
+      <ul class="sidebar-links">
+        <li><a href="#overview" class="active">Overview</a></li>
+        <li><a href="#earlymid">Early-Mid Rotation</a></li>
+        <li><a href="#em-winning" class="sub">→ Winning</a></li>
+        <li><a href="#em-losing" class="sub">→ Losing</a></li>
+        <li><a href="#mid">Midgame Rotation</a></li>
+        <li><a href="#mid-winning" class="sub">→ Winning</a></li>
+        <li><a href="#mid-losing" class="sub">→ Losing</a></li>
+        <li><a href="#comp-filter">By Comp Type</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-section">
+      <p class="sidebar-label">Other Chapters</p>
+      <ul class="sidebar-links">
+        <li><a href="draft.html">01 — Draft Picking</a></li>
+        <li><a href="turtle.html">02 — First Turtle</a></li>
+        <li><a href="lategame.html">04 — Lategame</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="content" id="overview">
+    <p class="breadcrumb">Macro Mechanics <span>/ Chapter 03</span></p>
+    <h1 class="page-title"><span>Rotations</span></h1>
+    <p class="page-intro">Rotations are the backbone of competitive macro. They determine how your team moves around the map to maximize resource control, pressure, and picks. Winning and losing teams rotate differently — and understanding both sides is what separates a reactive player from a decision-maker.</p>
+
+    <div class="callout info">
+      <p class="callout-label">📌 How to Read This Chapter</p>
+      <p>Each phase is split into Winning and Losing scenarios. Behavior changes based on your comp type, hero type, and role. Use your draft knowledge as context.</p>
+    </div>
+
+    <!-- EARLY MID -->
+    <div class="phase-header" id="earlymid">
+      <span class="phase-num">01</span>
+      <div class="phase-info">
+        <h2>Early-Mid Rotation</h2>
+        <p>Approx. 2:30 – 5:00 · Post-turtle through second objective window</p>
+      </div>
+    </div>
+    <p>The early-mid phase begins right after the first turtle resolves. Teams have initial items and first power spikes. The question: <strong>do you press the advantage or stabilize?</strong></p>
+
+    <h3 id="em-winning">When Winning — Early-Mid Disciplines</h3>
+    <p>Winning means you have a gold or kill lead. Clean teams convert advantages into structures and objective control, not chasing kills.</p>
+    <div class="scenario-pair">
+      <div class="scenario winning">
+        <p class="scenario-label">✓ Winning — Pick-off</p>
+        <h3>Snowball through picks</h3>
+        <p>With a lead, your catch tools are even more dangerous. Catcher + burst player should be walking the map looking for isolated targets near objectives.</p>
+      </div>
+      <div class="scenario winning">
+        <p class="scenario-label">✓ Winning — Split-Push</p>
+        <h3>Accelerate the split</h3>
+        <p>Winning split-push means your split-pusher got their first item. Send them back to lane with escort vision. The 4-man presses mid. Do not teamfight.</p>
+      </div>
+    </div>
+    <div class="scenario-pair">
+      <div class="scenario winning">
+        <p class="scenario-label">✓ Winning — UBE</p>
+        <h3>Force fight at an objective</h3>
+        <p>Use your gold lead to group mid and zone the enemy off the next turtle or Lord. Your sustain and AoE means you win prolonged fights.</p>
+      </div>
+      <div class="scenario winning" style="background:var(--surface2)">
+        <p class="scenario-label" style="color:var(--text-dim)">General Rule</p>
+        <h3 style="color:var(--text-muted)">Kills → structures → objectives</h3>
+        <p>After a kill in any comp, ask: what can we take right now? Don't recall. Rotate to the nearest objective immediately.</p>
+      </div>
+    </div>
+
+    <h3 id="em-losing">When Losing — Early-Mid Tactics</h3>
+    <p>Being behind in early-mid doesn't mean the game is over. Professional teams in MPL PH have won from large deficits by playing correct losing-side macro.</p>
+    <div class="callout danger">
+      <p class="callout-label">⚠️ Biggest Losing-Side Mistake</p>
+      <p>Forcing a 5v5 fight when behind. This hands the enemy team an even larger lead. Unless you have a reason to believe you win the fight, <strong>avoid open fights.</strong></p>
+    </div>
+    <div class="scenario-pair">
+      <div class="scenario losing">
+        <p class="scenario-label">↓ Losing — Pick-off</p>
+        <h3>Play for the miracle pick</h3>
+        <p>Set up CC traps in bushes near your own objectives. Wait for the enemy to overextend. One successful pick resets the game's pace.</p>
+      </div>
+      <div class="scenario losing">
+        <p class="scenario-label">↓ Losing — Split-Push</p>
+        <h3>Continue splitting — don't abandon it</h3>
+        <p>The split is still your win condition even when behind. Keep the split-pusher alive. Enemy being forced to respond is pressure even without kills.</p>
+      </div>
+    </div>
+    <div class="scenario-pair">
+      <div class="scenario losing">
+        <p class="scenario-label">↓ Losing — UBE</p>
+        <h3>Stall until sustain heroes scale</h3>
+        <p>Heal-based UBE comps grow stronger the longer a fight lasts. Avoid early skirmishes — force fights only when you have full ult availability and a positional advantage.</p>
+      </div>
+      <div class="scenario losing" style="background:var(--surface2)">
+        <p class="scenario-label" style="color:var(--text-dim)">General Rule</p>
+        <h3 style="color:var(--text-muted)">Recall together. Move safely.</h3>
+        <p>Don't farm alone when behind. Being caught out while losing makes it snowball faster. Move in pairs or groups.</p>
+      </div>
+    </div>
+
+    <!-- MIDGAME -->
+    <div class="phase-header" id="mid">
+      <span class="phase-num">02</span>
+      <div class="phase-info">
+        <h2>Midgame Rotation</h2>
+        <p>Approx. 5:00 – 10:00 · Second items, Lord approaching, team fights intensify</p>
+      </div>
+    </div>
+    <p>Midgame is where the game's narrative is written. One decisive fight often determines the trajectory. Rotations here are about <strong>positioning your team for the correct fight at the correct location.</strong></p>
+
+    <h3 id="mid-winning">When Winning — Midgame Disciplines</h3>
+    <div class="callout win">
+      <p class="callout-label">🏆 Winning Mindset</p>
+      <p>The goal is to translate gold lead into a structural lead — turrets, Lord, and base pressure. Don't become passive and let the enemy scale. The best MPL PH teams close games before the 12-minute mark.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Comp Type</th><th>Priority</th><th>Avoid</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Pick-off</strong></td><td>Use catches to open Lord. Never group to farm — keep pressure with vision and catches.</td><td>Losing your catcher without getting a kill.</td></tr>
+          <tr><td><strong>Split-Push</strong></td><td>Split-pusher takes inhibitor turret. 4-man rotates to Lord.</td><td>Abandoning the split to team fight.</td></tr>
+          <tr><td><strong>UBE</strong></td><td>Group mid, zone Lord, force the team fight. Win → Lord → End.</td><td>Fighting in narrow angles where your AoE can't connect.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 id="mid-losing">When Losing — Midgame Tactics</h3>
+    <p>Losing teams must shift from passive defense to <strong>calculated aggression</strong>. You need to take a fight you can win — but on your terms, not theirs.</p>
+    <div class="diagram">
+      <p class="diagram-title">Losing-Side Decision Tree — Midgame</p>
+      <pre>
+Enemy approaches Lord?
+├── YES: Can you contest?
+│   ├── YES → FIGHT NOW before they smite.
+│   │   Win → steal Lord → instant counter-push.
+│   └── NO → Concede Lord. Collapse to defend base entry.
+└── NO: They're farming / rotating
+    ├── Isolated enemy? → CATCH. Snowball.
+    └── No opportunity → shove waves, stack vision, wait.</pre>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Role</th><th>Losing-Side Midgame Duty</th></tr></thead>
+        <tbody id="losingRoleTable"></tbody>
+      </table>
+    </div>
+
+    <h2 id="comp-filter">Rotation Differences by Comp Type</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Comp</th><th>Early-Mid</th><th>Midgame</th><th>What Breaks It</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Pick-off</strong></td><td>Roam hunts, Jungle follows</td><td>Catch → Lord → Push</td><td>No catch lands; enemy groups perfectly</td></tr>
+          <tr><td><strong>Split-Push</strong></td><td>4 rotates, 1 pushes</td><td>Inhibitor pressure + Lord threat</td><td>Split-pusher caught 1v2 repeatedly</td></tr>
+          <tr><td><strong>UBE</strong></td><td>Group early for objectives</td><td>Zone → Fight → Lord</td><td>Initiator misses CC; enemy picks off backline first</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="page-nav">
+      <a href="turtle.html">← Chapter 02: First Turtle</a>
+      <a href="lategame.html">Chapter 04: Lategame →</a>
+    </div>
+  </main>
+</div>
+
+<script src="icons.js"></script>
+<script>
+const losingRoles=[
+  ['EXP Lane','Never die alone. Shove waves. Be there for team fights even if you lost lane.'],
+  ['Midlane','Provide vision. Poke from range. Don\'t use ult unless the fight is winnable.'],
+  ['Jungle','Secure remaining jungle camps. Do NOT attempt Lord steal unless enemy is very low.'],
+  ['Roam','Set vision traps. Peel for carry. Initiate only on a clear multi-man CC opportunity.'],
+  ['Gold Lane','Farm safely. Do not rotate into danger. Your scaling is the win condition — protect it.'],
+];
+const lt=document.getElementById('losingRoleTable');
+losingRoles.forEach(([role,duty])=>{
+  lt.innerHTML+=`<tr><td><strong>${role}</strong></td><td>${duty}</td></tr>`;
+});
+</script>
+</body>
+</html>
